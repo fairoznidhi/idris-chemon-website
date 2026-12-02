@@ -1,5 +1,5 @@
 /**
- * Idris Chemon website — contact form → Google Sheet
+ * Idris Chemon website: contact form → Google Sheet
  * Paste this into Extensions → Apps Script of your Google Sheet, then Deploy as a Web app.
  */
 const SHEET_NAME = 'Messages';

@@ -36,11 +36,13 @@ body.lang-en .strip-grid b.en-num{display:block}
 .brand{display:flex;align-items:center;gap:12px}
 .logo{width:56px;height:56px;object-fit:contain}
 .brand-text{display:flex;flex-direction:column;line-height:1.2}
-.brand-text strong{font-size:1.15rem;color:var(--g800);max-width:340px}
-.menu{display:flex;align-items:center;gap:6px}
-.menu a{padding:8px 12px;border-radius:999px;font-size:.95rem;font-weight:500;color:var(--g800);transition:.2s}
+.brand-text strong{font-size:1.15rem;color:var(--g800);white-space:nowrap}
+@media (max-width:560px){.brand-text strong{white-space:normal;text-wrap:balance;font-size:1rem}}
+.menu{display:flex;align-items:center;gap:2px}
+.menu a{white-space:nowrap;padding:5px 10px;border-radius:999px;font-size:.85rem;font-weight:500;color:var(--g800);transition:background .2s,color .2s}
 .menu a:hover{background:var(--g100)}
-.lang-toggle{margin-left:8px;background:var(--g700);color:#fff;border:0;padding:8px 16px;border-radius:999px;font:inherit;font-weight:600;cursor:pointer}
+.menu a.active{background:var(--g700);color:#fff}
+.lang-toggle{margin-left:8px;background:var(--g700);color:#fff;border:0;padding:6px 14px;border-radius:999px;font:inherit;font-size:.85rem;font-weight:600;cursor:pointer}
 .lang-toggle:hover{background:var(--g800)}
 .menu-btn{display:none;background:none;border:1px solid var(--line);border-radius:8px;font-size:1.4rem;padding:2px 10px;cursor:pointer;color:var(--g800)}
 
@@ -80,20 +82,20 @@ h4{margin:22px 0 8px;color:var(--g700);font-weight:700}
 p{color:var(--muted);margin-bottom:14px}
 .two-col{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
 
-.values{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
-.values span{background:var(--g100);color:var(--g800);padding:6px 16px;border-radius:999px;font-weight:500;font-size:.92rem}
 
 figure img{border-radius:var(--radius);box-shadow:var(--shadow)}
 figcaption{text-align:center;font-size:.88rem;color:var(--muted);margin-top:10px}
-.about-photo img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.about-photo img{width:100%;height:auto}
 
 /* cards */
 .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.cards.three{grid-template-columns:repeat(3,1fr);margin-top:44px}
+.cards.three{grid-template-columns:repeat(4,1fr);margin-top:44px}
 .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;transition:.25s;position:relative;overflow:hidden}
 .card::before{content:"";position:absolute;left:0;top:0;height:4px;width:100%;background:linear-gradient(90deg,var(--g600),var(--g200))}
 .card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
-.card .icon{font-size:2.2rem;width:62px;height:62px;display:grid;place-items:center;background:var(--g100);border-radius:16px;margin-bottom:16px}
+.card .icon{width:60px;height:60px;display:grid;place-items:center;background:var(--g100);color:var(--g700);border-radius:16px;margin-bottom:18px;transition:background .25s,color .25s}
+.card .icon svg{width:34px;height:34px;fill:currentColor}
+.card:hover .icon{background:var(--g700);color:#fff}
 
 /* objectives */
 .objectives{list-style:none;counter-reset:o;display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -133,6 +135,7 @@ body.lang-bn .objectives li::before{content:counter(o, bengali)}
 .gov-box.small{min-width:180px}
 .gov-line{width:2px;height:26px;background:var(--g600)}
 .gov-row{display:flex;gap:20px;flex-wrap:wrap;justify-content:center}
+.gov-note{max-width:560px;text-align:center;font-size:.92rem;margin:14px auto 0}
 
 /* CTA */
 .cta{background:linear-gradient(120deg,var(--g800),var(--g600));color:#fff;text-align:center;padding:70px 0}
@@ -160,12 +163,12 @@ body.lang-bn .objectives li::before{content:counter(o, bengali)}
 
 /* responsive */
 @media (max-width:980px){
-  .cards{grid-template-columns:repeat(2,1fr)}
-  .two-col{grid-template-columns:1fr;gap:34px}
+  .cards,.cards.three{grid-template-columns:repeat(2,1fr)}
+    .two-col{grid-template-columns:1fr;gap:34px}
   .objectives{grid-template-columns:1fr}
   .gallery{grid-template-columns:repeat(2,1fr)}
 }
-@media (max-width:820px){
+@media (max-width:1180px){
   .menu-btn{display:block}
   .menu{position:absolute;top:100%;left:0;right:0;background:#fff;flex-direction:column;align-items:stretch;padding:12px 4%;border-bottom:1px solid var(--line);display:none}
   .menu.open{display:flex}

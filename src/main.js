@@ -30,6 +30,19 @@ btn.addEventListener('click', () => {
 });
 menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.classList.remove('open')));
 
+// Highlight the menu item for the section currently on screen
+const navLinks = [...menu.querySelectorAll('a[href^="#"]')];
+const sections = navLinks.map(a => document.querySelector(a.getAttribute('href'))).filter(Boolean);
+const setActive = id => navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+const sectionObs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id); });
+}, { rootMargin: '-45% 0px -50% 0px' });
+sections.forEach(s => sectionObs.observe(s));
+// Clear the highlight when scrolled back up to the hero
+window.addEventListener('scroll', () => {
+  if (window.scrollY < sections[0].offsetTop - window.innerHeight / 2) setActive(null);
+}, { passive: true });
+
 // Lightbox
 const lb = document.getElementById('lightbox');
 const lbImg = lb.querySelector('img');
