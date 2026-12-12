@@ -55,7 +55,7 @@ body.lang-en .strip-grid b.en-num{display:block}
 .hero-inner{position:relative;padding:90px 0}
 .motto{display:inline-block;background:rgba(187,247,208,.18);border:1px solid rgba(187,247,208,.5);padding:4px 16px;border-radius:999px;font-weight:500;margin-bottom:20px;color:var(--g200)}
 .hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.2;max-width:850px;font-weight:700}
-.lead{max-width:640px;margin-top:20px;font-size:1.15rem;color:#e7f9ec}
+.lead{max-width:640px;margin-top:20px;font-size:1.15rem;color:#e7f9ec;text-wrap:balance}
 .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .btn{display:inline-block;padding:12px 26px;border-radius:999px;font:inherit;font-weight:600;border:2px solid transparent;cursor:pointer;transition:.2s}
 .btn-primary{background:var(--g600);color:#fff}
@@ -116,6 +116,7 @@ body.lang-bn .objectives li::before{content:counter(o, bengali)}
 .form-preview img{width:100%;height:auto;border:1px solid var(--line);background:#fff}
 
 /* hall booking */
+.charity-note{margin-top:14px;padding:12px 16px;border-radius:10px;background:var(--g100);color:var(--g800);font-size:.95rem;font-weight:500}
 #booking .two-col{align-items:start;grid-template-columns:1fr 1.05fr}
 .notice{margin-top:22px;border:1px solid var(--g200);border-left:4px solid var(--g600);background:var(--g50);border-radius:10px;padding:14px 18px}
 .notice b{display:block;color:var(--g800);margin-bottom:6px}
