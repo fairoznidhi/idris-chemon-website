@@ -168,6 +168,10 @@ body.lang-bn .notice ol{list-style:bengali}
 .contact-list li{padding:14px 0;border-bottom:1px dashed var(--line);display:flex;flex-direction:column}
 .contact-list b{color:var(--g800)}
 .note{font-size:.92rem}
+.contact-person{margin-top:6px;font-size:.92rem;color:var(--muted)}
+.contact-person b{font-weight:600}
+.contact-person a{color:inherit;white-space:nowrap}
+.contact-person a:hover{color:var(--g700);text-decoration:underline}
 .contact-form{background:var(--g50);border:1px solid var(--line);border-radius:var(--radius);padding:28px;display:flex;flex-direction:column;gap:14px}
 .contact-form label{display:flex;flex-direction:column;gap:4px;font-weight:500;color:var(--g800);font-size:.95rem}
 .contact-form input,.contact-form select,.contact-form textarea{font:inherit;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:#fff}
