@@ -139,6 +139,7 @@ body.lang-bn .notice ol{list-style:bengali}
 .kids-title{text-align:center;margin:48px 0 20px;color:var(--g800)}
 .kids{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
 .kid{width:calc((100% - 6*16px)/7)}
+.kid figcaption{margin-top:10px;text-align:center;font-weight:600;font-size:.88rem;line-height:1.35;color:var(--g800)}
 @media (max-width:980px){.kid{width:calc((100% - 3*16px)/4)}}
 @media (max-width:620px){.parent{width:42%}.parents{gap:16px}.kids{gap:10px}.kid{width:calc((100% - 2*10px)/3)}}
 
