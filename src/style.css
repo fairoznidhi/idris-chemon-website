@@ -168,7 +168,7 @@ body.lang-bn .notice ol{list-style:bengali}
 
 /* CTA */
 .cta{background:linear-gradient(120deg,var(--g800),var(--g600));color:#fff;text-align:center;padding:70px 0}
-.cta h2{color:#fff}
+.cta h2{color:#fff;margin-bottom:24px}
 .cta p{color:#e7f9ec;max-width:600px;margin:0 auto 24px}
 
 /* contact */
